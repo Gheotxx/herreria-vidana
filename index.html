@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herrería Vidaña | Herreros en Cd. Juárez</title>
+  <meta name="description" content="Herrería Vidaña en Cd. Juárez: trabajos de herrería general, industrial, tejabanes, puertas, portones, escaleras, soldadura y pintura. Cotiza hoy.">
+  <meta name="keywords" content="Herrería Cd Juárez, herrero, herrería industrial, puertas de metal, portones, tejabanes, soldadura, Herreria Vidaña">
+  <meta name="author" content="Herrería Vidaña">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Herrería Vidaña - Herreros Profesionales en Cd. Juárez">
+  <meta property="og:description" content="Expertos en herrería general, industrial, tejabanes, puertas, portones y más. Cotiza sin compromiso.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://herreriavidana.com">
+  <meta property="og:locale" content="es_MX">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    :root {
+      --black: #0f0f0f;
+      --dark-metal: #1a1a2e;
+      --charcoal: #2d2d3a;
+      --steel: #4a4a5a;
+      --copper: #d4762a;
+      --copper-light: #e8944a;
+      --copper-dark: #b85e1a;
+      --warm-gray: #f5f3ef;
+      --white: #ffffff;
+      --text: #1a1a1a;
+      --text-light: #6b6b7b;
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+      --shadow-lg: 0 12px 48px rgba(0,0,0,0.12);
+      --radius: 12px;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .section {
+      padding: 100px 0;
+    }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      color: var(--black);
+    }
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      max-width: 600px;
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 16px 0;
+      transition: var(--transition);
+    }
+    .navbar.scrolled {
+      background: rgba(15,15,15,0.95);
+      backdrop-filter: blur(12px);
+      padding: 10px 0;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+    }
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--white);
+    }
+    .navbar .logo i {
+      color: var(--copper);
+      font-size: 1.6rem;
+    }
+    .navbar .logo span {
+      color: var(--copper);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: rgba(255,255,255,0.75);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--copper);
+      transition: var(--transition);
+    }
+    .nav-links a:hover {
+      color: var(--white);
+    }
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+    .nav-cta {
+      background: var(--copper);
+      color: var(--white) !important;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-weight: 600 !important;
+    }
+    .nav-cta::after {
+      display: none !important;
+    }
+    .nav-cta:hover {
+      background: var(--copper-light) !important;
+    }
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--white);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.75) 50%, rgba(0,0,0,0.92) 100%);
+      z-index: 1;
+      pointer-events: none;
+    }
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(212,118,42,0.12);
+      border: 1px solid rgba(212,118,42,0.25);
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      color: var(--copper-light);
+      font-weight: 500;
+      margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .hero h1 span {
+      color: var(--copper);
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: rgba(255,255,255,0.6);
+      margin: 20px 0 36px;
+      max-width: 540px;
+      line-height: 1.7;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 32px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--copper);
+      color: var(--white);
+    }
+    .btn-primary:hover {
+      background: var(--copper-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(212,118,42,0.3);
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.08);
+      color: var(--white);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.14);
+      transform: translateY(-2px);
+    }
+    .btn-whatsapp {
+      background: #25D366;
+      color: var(--white);
+    }
+    .btn-whatsapp:hover {
+      background: #20bd5a;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(37,211,102,0.3);
+    }
+
+    /* ===== ABOUT / SERVICIOS ===== */
+    .servicios {
+      background: var(--warm-gray);
+    }
+    .servicios-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 50px;
+    }
+    .servicio-card {
+      background: var(--white);
+      padding: 32px 28px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      border: 1px solid transparent;
+    }
+    .servicio-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(212,118,42,0.15);
+    }
+    .servicio-card .icon {
+      width: 56px;
+      height: 56px;
+      background: rgba(212,118,42,0.1);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      color: var(--copper);
+      margin-bottom: 20px;
+    }
+    .servicio-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .servicio-card p {
+      color: var(--text-light);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    /* ===== GALLERY ===== */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 50px;
+    }
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--charcoal);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .gallery-item:hover {
+      transform: scale(1.02);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+    .gallery-item .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: var(--transition);
+    }
+    .gallery-item:hover .overlay {
+      opacity: 1;
+    }
+    .gallery-item .overlay i {
+      color: var(--white);
+      font-size: 2rem;
+    }
+    .gallery-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: rgba(255,255,255,0.4);
+      font-size: 0.9rem;
+      height: 100%;
+    }
+    .gallery-placeholder i {
+      font-size: 2.5rem;
+    }
+
+    /* ===== UBICACIÓN ===== */
+    .ubicacion {
+      background: var(--warm-gray);
+    }
+    .ubicacion-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      margin-top: 50px;
+      align-items: start;
+    }
+    .ubicacion-info h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .ubicacion-info p {
+      color: var(--text-light);
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+    .ubicacion-details {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .ubicacion-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .ubicacion-detail i {
+      width: 44px;
+      height: 44px;
+      background: var(--white);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--copper);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .ubicacion-detail strong {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+    .ubicacion-detail span {
+      font-size: 0.92rem;
+      color: var(--text-light);
+    }
+    .ubicacion-map {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .ubicacion-map iframe {
+      width: 100%;
+      height: 380px;
+      border: none;
+      display: block;
+    }
+
+    /* ===== CONTACTO ===== */
+    .contacto-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      margin-top: 50px;
+    }
+    .contacto-info {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .contacto-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 24px;
+      background: var(--warm-gray);
+      border-radius: var(--radius);
+      transition: var(--transition);
+    }
+    .contacto-card:hover {
+      transform: translateX(6px);
+    }
+    .contacto-card i {
+      width: 48px;
+      height: 48px;
+      background: var(--white);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: var(--copper);
+      flex-shrink: 0;
+    }
+    .contacto-card h4 {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+    .contacto-card a, .contacto-card p {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--black);
+    }
+    .contacto-card a:hover {
+      color: var(--copper);
+    }
+    .contacto-form {
+      background: var(--warm-gray);
+      padding: 40px;
+      border-radius: var(--radius);
+    }
+    .contacto-form h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+    .form-group {
+      margin-bottom: 18px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border: 2px solid #e0ddd9;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      background: var(--white);
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--copper);
+      box-shadow: 0 0 0 4px rgba(212,118,42,0.1);
+    }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--black);
+      color: rgba(255,255,255,0.6);
+      padding: 48px 0 24px;
+    }
+    footer .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      text-align: center;
+    }
+    footer .logo {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+    footer .logo i {
+      color: var(--copper);
+    }
+    footer .logo span {
+      color: var(--copper);
+    }
+    footer .social-links {
+      display: flex;
+      gap: 16px;
+    }
+    footer .social-links a {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 1.1rem;
+      transition: var(--transition);
+    }
+    footer .social-links a:hover {
+      background: var(--copper);
+      color: var(--white);
+      transform: translateY(-3px);
+    }
+    footer .copy {
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding-top: 20px;
+      width: 100%;
+    }
+
+    /* ===== WHATSAPP FLOATING ===== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      width: 60px;
+      height: 60px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 1.8rem;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 28px rgba(37,211,102,0.5);
+    }
+    .whatsapp-float .tooltip {
+      position: absolute;
+      right: 70px;
+      background: var(--black);
+      color: var(--white);
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+    }
+    .whatsapp-float:hover .tooltip {
+      opacity: 1;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .fade-up-delay-1 { transition-delay: 0.1s; }
+    .fade-up-delay-2 { transition-delay: 0.2s; }
+    .fade-up-delay-3 { transition-delay: 0.3s; }
+    .fade-up-delay-4 { transition-delay: 0.4s; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 968px) {
+      .hero h1 { font-size: 3rem; }
+      .section-title { font-size: 2rem; }
+      .ubicacion-wrapper { grid-template-columns: 1fr; }
+      .contacto-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: var(--black);
+        flex-direction: column;
+        padding: 80px 32px 32px;
+        gap: 24px;
+        transition: var(--transition);
+        box-shadow: -8px 0 30px rgba(0,0,0,0.5);
+      }
+      .nav-links.open {
+        right: 0;
+      }
+      .nav-toggle {
+        display: block;
+      }
+      .hero h1 { font-size: 2.2rem; }
+      .hero p { font-size: 1rem; }
+      .section { padding: 60px 0; }
+      .section-title { font-size: 1.7rem; }
+      .servicios-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .contacto-form { padding: 24px; }
+      .whatsapp-float { width: 52px; height: 52px; font-size: 1.5rem; }
+    }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 1.8rem; }
+      .hero-actions .btn { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="logo">
+        <i class="fas fa-hammer"></i>
+        Herreria<span>Vidaña</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="https://wa.me/526564860051" target="_blank" rel="noopener" class="nav-cta"><i class="fab fa-whatsapp"></i> Cotiza</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <img class="hero-bg-img" src="https://i.imgur.com/ePS8Nac.png" alt="Fondo Herrería Vidaña" loading="lazy">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-star"></i>
+          Expertos en Herreria desde Cd. Juárez
+        </div>
+        <h1>Forjamos <span>Metal</span><br>Construimos <span>Confianza</span></h1>
+        <p>Más de 15 años de experiencia en trabajos de herrería general, industrial y residencial en Ciudad Juárez. Calidad, puntualidad y presupuestos sin compromiso.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/526564860051?text=Hola%21+Quisiera+una+cotizaci%C3%B3n" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <i class="fab fa-whatsapp"></i> Cotiza por WhatsApp
+          </a>
+          <a href="#servicios" class="btn btn-secondary">
+            Ver Servicios <i class="fas fa-arrow-down"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section class="section servicios" id="servicios">
+    <div class="container">
+      <div class="section-label">Servicios</div>
+      <h2 class="section-title">Todo en <span style="color:var(--copper)">Herrería</span></h2>
+      <p class="section-subtitle">Ofrecemos soluciones completas en metal para tu hogar, negocio o industria en Cd. Juárez y área metropolitana.</p>
+      <div class="servicios-grid">
+        <div class="servicio-card fade-up">
+          <div class="icon"><i class="fas fa-building"></i></div>
+          <h3>Herrería General</h3>
+          <p>Todo tipo de trabajos en metal para mantenimiento, reparación y fabricación a medida.</p>
+        </div>
+        <div class="servicio-card fade-up fade-up-delay-1">
+          <div class="icon"><i class="fas fa-industry"></i></div>
+          <h3>Herrería Industrial</h3>
+          <p>Estructuras metálicas, bases para maquinaria, protección perimetral y más.</p>
+        </div>
+        <div class="servicio-card fade-up fade-up-delay-2">
+          <div class="icon"><i class="fas fa-umbrella"></i></div>
+          <h3>Tejabanes</h3>
+          <p>Techos de lámina y estructuras metálicas para cualquier necesidad.</p>
+        </div>
+        <div class="servicio-card fade-up fade-up-delay-3">
+          <div class="icon"><i class="fas fa-door-open"></i></div>
+          <h3>Puertas Principales</h3>
+          <p>Puertas de herrería residenciales y comerciales, con acabados de alta durabilidad.</p>
+        </div>
+        <div class="servicio-card fade-up fade-up-delay-4">
+          <div class="icon"><i class="fas fa-chess-rook"></i></div>
+          <h3>Portones</h3>
+          <p>Portones corredizos, abatibles para cocheras y accesos vehiculares.</p>
+        </div>
+        <div class="servicio-card fade-up">
+          <div class="icon"><i class="fas fa-border-all"></i></div>
+          <h3>Paquetes de Rejas y Puertas</h3>
+          <p>Conjuntos de protección (sprints) para ventanas y accesos en fraccionamientos y casas.</p>
+        </div>
+        <div class="servicio-card fade-up fade-up-delay-1">
+          <div class="icon"><i class="fas fa-stairs"></i></div>
+          <h3>Escaleras Submarinas</h3>
+          <p>Escaleras metálicas tipo caracol o rectas para interiores y exteriores.</p>
+        </div>
+        <div class="servicio-card fade-up fade-up-delay-2">
+          <div class="icon"><i class="fas fa-water"></i></div>
+          <h3>Bases para Rotoplas</h3>
+          <p>Estructuras metálicas resistentes para soporte de tinacos y contenedores de agua.</p>
+        </div>
+        <div class="servicio-card fade-up fade-up-delay-3">
+          <div class="icon"><i class="fas fa-tools"></i></div>
+          <h3>Soldadura General</h3>
+          <p>Servicios de soldadura general, para reparaciones y fabricaciones.</p>
+        </div>
+        <div class="servicio-card fade-up fade-up-delay-4">
+          <div class="icon"><i class="fas fa-paint-roller"></i></div>
+          <h3>Trabajos de Pintura</h3>
+          <p>Cualquier tipo de aplicación de pintura, todo a su necesidad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERÍA ===== -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <div class="section-label">Galería</div>
+      <h2 class="section-title">Nuestros <span style="color:var(--copper)">Trabajos</span></h2>
+      <p class="section-subtitle">Conoce algunos de los proyectos que hemos realizado para nuestros clientes en Cd. Juárez.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item fade-up">
+          <div class="gallery-placeholder">
+            <i class="fas fa-image"></i>
+            <span>Puerta Residencial</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-up fade-up-delay-1">
+          <div class="gallery-placeholder">
+            <i class="fas fa-image"></i>
+            <span>Portón Automático</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-up fade-up-delay-2">
+          <div class="gallery-placeholder">
+            <i class="fas fa-image"></i>
+            <span>Tejaban</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-up">
+          <div class="gallery-placeholder">
+            <i class="fas fa-image"></i>
+            <span>Escalera Caracol</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-up fade-up-delay-1">
+          <div class="gallery-placeholder">
+            <i class="fas fa-image"></i>
+            <span>Estructura Industrial</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-up fade-up-delay-2">
+          <div class="gallery-placeholder">
+            <i class="fas fa-image"></i>
+            <span>Rejas de Protección</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-up">
+          <div class="gallery-placeholder">
+            <i class="fas fa-image"></i>
+            <span>Base Rotoplas</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-up fade-up-delay-1">
+          <div class="gallery-placeholder">
+            <i class="fas fa-image"></i>
+            <span>Puerta Principal</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-up fade-up-delay-2">
+          <div class="gallery-placeholder">
+            <i class="fas fa-image"></i>
+            <span>Soldadura Especial</span>
+          </div>
+        </div>
+      </div>
+      <p style="text-align:center;margin-top:24px;color:var(--text-light);font-size:0.9rem;">
+        <i class="fas fa-camera"></i> Próximamente estaremos subiendo fotos reales de nuestros trabajos. ¡Síguenos en Facebook para verlas!
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== UBICACIÓN ===== -->
+  <section class="section ubicacion" id="ubicacion">
+    <div class="container">
+      <div class="section-label">Ubicación</div>
+      <h2 class="section-title">Encuéntranos en <span style="color:var(--copper)">Cd. Juárez</span></h2>
+      <p class="section-subtitle">Estamos ubicados al suroriente de la ciudad. Contáctanos para coordinar una visita o cotización a domicilio.</p>
+      <div class="ubicacion-wrapper">
+        <div class="ubicacion-info fade-up">
+          <h3>Herrería Vidaña</h3>
+          <p>Atendemos toda el área metropolitana de Ciudad Juárez.Realizamos trabajos en domicilio y presupuestos sin costo.</p>
+          <div class="ubicacion-details">
+            <div class="ubicacion-detail">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Dirección</strong>
+                <span>Basílica de Sta. Malaga, Cerrada del Parque, 32575 Juárez, Chih.</span>
+              </div>
+            </div>
+            <div class="ubicacion-detail">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <strong>Teléfono / WhatsApp</strong>
+                <span><a href="https://wa.me/526564860051" target="_blank" rel="noopener" style="color:var(--copper);font-weight:600;">+52 656 486 0051</a></span>
+              </div>
+            </div>
+            <div class="ubicacion-detail">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>Correo Electrónico</strong>
+                <span><a href="mailto:pablovidana82@gmail.com" style="color:var(--copper);font-weight:600;">pablovidana82@gmail.com</a></span>
+              </div>
+            </div>
+            <div class="ubicacion-detail">
+              <i class="fab fa-facebook"></i>
+              <div>
+                <strong>Facebook</strong>
+                <span><a href="https://www.facebook.com/pablo.vidana.2025/" target="_blank" rel="noopener" style="color:var(--copper);font-weight:600;">@pablo.vidana.2025</a></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ubicacion-map fade-up fade-up-delay-1">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3399.1201411914943!2d-106.427395!3d31.627475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86e4f6b8b8b8b8b8%3A0x8b8b8b8b8b8b8b8b!2sBas%C3%ADlica%20de%20Sta.%20Malaga%2C%20Cerrada%20del%20Parque%2C%2032575%20Ju%C3%A1rez%2C%20Chih.!5e0!3m2!1ses-419!2smx!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de Herrería Vidaña"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="section-label">Contacto</div>
+      <h2 class="section-title">Hablemos de tu <span style="color:var(--copper)">Proyecto</span></h2>
+      <p class="section-subtitle">Solicita una cotización sin compromiso. Te responderemos a la brevedad.</p>
+      <div class="contacto-grid">
+        <div class="contacto-info fade-up">
+          <div class="contacto-card">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/526564860051" target="_blank" rel="noopener">+52 656 486 0051</a>
+            </div>
+          </div>
+          <div class="contacto-card">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Teléfono</h4>
+              <a href="tel:+526564860051">+52 656 486 0051</a>
+            </div>
+          </div>
+          <div class="contacto-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Correo Electrónico</h4>
+              <a href="mailto:pablovidana82@gmail.com">pablovidana82@gmail.com</a>
+            </div>
+          </div>
+          <div class="contacto-card">
+            <i class="fab fa-facebook"></i>
+            <div>
+              <h4>Facebook</h4>
+              <a href="https://www.facebook.com/pablo.vidana.2025/" target="_blank" rel="noopener">@pablo.vidana.2025</a>
+            </div>
+          </div>
+          <div class="contacto-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Dirección</h4>
+              <p>Basílica de Sta. Malaga, Cerrada del Parque, 32575 Juárez, Chih.</p>
+            </div>
+          </div>
+        </div>
+        <div class="contacto-form fade-up fade-up-delay-1">
+          <h3>Envíanos un mensaje</h3>
+          <form id="contactForm" action="https://formsubmit.co/pablovidana82@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nueva cotización - Herrería Vidaña">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <div class="form-group">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan Pérez">
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" required placeholder="Ej: 656 123 4567">
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+            </div>
+            <div class="form-group">
+              <label for="mensaje">¿Qué necesitas?</label>
+              <textarea id="mensaje" name="mensaje" required placeholder="Describe el trabajo que necesitas (tipo, medidas, material, etc.)"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              <i class="fas fa-paper-plane"></i> Enviar Cotización
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <a href="#hero" class="logo" style="font-size:1.4rem;">
+        <i class="fas fa-hammer"></i>
+        Herreria<span>Vidaña</span>
+      </a>
+      <p style="color:rgba(255,255,255,0.4);font-size:0.9rem;">
+        Herreros profesionales en Ciudad Juárez, Chihuahua. Calidad y confianza en cada proyecto.
+      </p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/pablo.vidana.2025/" target="_blank" rel="noopener" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://wa.me/526564860051" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="mailto:pablovidana82@gmail.com" aria-label="Correo">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+      <p class="copy">
+        &copy; 2026 Herrería Vidaña. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOATING ===== -->
+  <a href="https://wa.me/526564860051?text=Hola%21+Quisiera+una+cotizaci%C3%B3n" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="tooltip">¡Cotiza aquí!</span>
+  </a>
+
+  <script>
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      const icon = navToggle.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-times');
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        const icon = navToggle.querySelector('i');
+        icon.classList.add('fa-bars');
+        icon.classList.remove('fa-times');
+      });
+    });
+
+    // Scroll reveal animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Contact form confirmation
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      const btn = this.querySelector('button[type="submit"]');
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+      btn.disabled = true;
+    });
+  </script>
+</body>
+</html>
